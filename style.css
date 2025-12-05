@@ -1,0 +1,42 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 100px auto;
+    gap: 20px;
+}
+.root{
+    background-color: black;
+    height: 350px;
+    width: 150px;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+p{
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    background-color: rgb(61, 60, 60);
+    margin: 15px;
+}
+button{
+    background-color: lightslategray;
+    margin: 35px 0px;
+    padding: 10px;
+    height: 40px;
+    width: 90px;
+    border-radius: 10px;
+}
+.circles{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;    
+    align-items: center;
+}
+.all-off{
+    background-color: rgb(61, 60, 60);
+    box-shadow: none;
+}
